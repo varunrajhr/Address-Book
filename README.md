@@ -9,7 +9,7 @@ It is a command-line contacts management program written in C. It allows users t
 - Delete Contact - Search and remove existing contacts.
 - Data Persistence - Save and load contact records using a CSV file.
   
-##Technologies Used
+## Technologies Used
 - C Programming Language
 - Structures and pointers
 - File Operations
